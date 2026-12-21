@@ -12,3 +12,15 @@ __pycache__/
 **/train_batch*.jpg
 **/val_batch*.jpg
 **/samples/
+
+# ROS / catkin generated files
+src/simulation/Simulator/build/
+src/simulation/Simulator/devel/
+src/simulation/Simulator/logs/
+src/simulation/Simulator/.catkin_workspace
+src/simulation/Simulator/src/CMakeLists.txt
+
+# Texture backups and Python cache
+*.bak
+__pycache__/
+*.pyc
