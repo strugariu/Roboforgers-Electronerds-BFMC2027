@@ -1,0 +1,12 @@
+{
+  "model": "yolo26n.pt",
+  "data_yaml": "/content/bfmc_signs/bfmc-6btkg/data_fixed.yaml",
+  "imgsz": 416,
+  "epochs": 60,
+  "batch": 16,
+  "fliplr": 0.0,
+  "resumed": false,
+  "save_dir": "/content/bfmc_signs/runs/bfmc/signs_v1",
+  "best_weights": "/content/bfmc_signs/runs/bfmc/signs_v1/weights/best.pt",
+  "results_csv": "/content/bfmc_signs/runs/bfmc/signs_v1/results.csv"
+}

@@ -1,0 +1,14 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Datasets, videos, and heavy training artifacts
+**/bfmc-6btkg/
+*.zip
+*.mp4
+**/weights/last.pt
+**/train_batch*.jpg
+**/val_batch*.jpg
+**/samples/

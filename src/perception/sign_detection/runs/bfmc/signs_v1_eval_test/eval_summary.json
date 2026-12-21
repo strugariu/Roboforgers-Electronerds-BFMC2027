@@ -1,0 +1,26 @@
+{
+  "weights": "/content/bfmc_signs/runs/bfmc/signs_v1/weights/best.pt",
+  "split": "test",
+  "split_is_independent": true,
+  "imgsz": 416,
+  "device": "0",
+  "precision": 0.9346,
+  "recall": 0.9562,
+  "f1": 0.9453,
+  "mAP50": 0.9674,
+  "mAP75": 0.9285,
+  "mAP50_95": 0.8056,
+  "latency": {
+    "images_timed": 50,
+    "avg_ms": 13.86,
+    "p95_ms": 15.28,
+    "fps": 72.17
+  },
+  "samples_saved": 16,
+  "ncnn_export_path": "/content/bfmc_signs/runs/bfmc/signs_v1/weights/best_ncnn_model",
+  "ncnn_export_args": {
+    "format": "ncnn",
+    "imgsz": 416,
+    "half": true
+  }
+}
